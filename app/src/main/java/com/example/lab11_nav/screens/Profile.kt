@@ -11,6 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+
 @Composable
 fun Profile(onClearBackStack: () -> Unit) {
     Box(
@@ -25,6 +26,7 @@ fun Profile(onClearBackStack: () -> Unit) {
             )
             Spacer(modifier = Modifier.size(30.dp))
             Button(onClick = {
+                onClearBackStack()
             }) {
                 Text(text = "Go Home")
             }
